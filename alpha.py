@@ -35,9 +35,36 @@ st.markdown("""
 
     /* Slick Dark Mode Gradient Background */
     .stApp {
-        background: radial-gradient(circle at 50% 0%, #1e1b4b, #09090b);
-        color: #f4f4f5;
+    margin: 0;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        -45deg,
+        #ff0080,
+        #ff8c00,
+        #ffee00,
+        #00ff87,
+        #00c3ff,
+        #4d6dff,
+        #9d4dff,
+        #ff0080
+    );
+
+    background-size: 500% 500%;
+    animation: rainbow 3s ease-in-out infinite;
+}
+
+@keyframes rainbow {
+    0% {
+        background-position: 0% 50%;
     }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}        
     
     /* Hide Default Header & Footer */
     header, footer {
